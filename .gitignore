@@ -23,3 +23,8 @@ argus_static/
 
 .pytest_cache/
 .coverage
+# Claude Code files: instructions for handling the project, not the project (Nick, 2026-11-27)
+CLAUDE.md
+.claude/
+# Vendored dependencies ship their own; vendor/ must match upstream.
+!vendor/**/CLAUDE.md
